@@ -1,5 +1,3 @@
-Welcome to the unn-mobile wiki!
-
 ### Рабочий цикл
 
 * Есть задачи, собранные в Projects в столбце TODO
