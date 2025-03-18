@@ -24,6 +24,10 @@
 
 `minorchange/{number}`
 
+Для рефакторинга: 
+
+`refactor/{number}`
+
 # Flow для релиза:
 
 1. Создание плана через milestones
